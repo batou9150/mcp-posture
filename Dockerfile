@@ -14,7 +14,7 @@ RUN uv export --locked --no-dev --no-emit-project --format requirements-txt -o r
  && uv build --wheel --out-dir /dist \
  && uv pip install --python python3.13 --target /app --no-deps /dist/*.whl
 
-FROM gcr.io/distroless/python3-debian13:nonroot@sha256:72de1dda9d4c52c370e2ef2d93c28e3e1a8193c92058b7dfa42bace38a83d114
+FROM gcr.io/distroless/python3-debian13:nonroot@sha256:ea9e345788506e3b546f48ac256f461ab4c98bd08360878ae27fb1ec500304f0
 LABEL org.opencontainers.image.title="mcp-posture" \
       org.opencontainers.image.description="Security posture scanner for remote MCP servers" \
       org.opencontainers.image.source="https://github.com/batou9150/mcp-posture" \
