@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.2.4](https://github.com/batou9150/mcp-posture/compare/v1.2.3...v1.2.4) (2026-12-14)
+
+
+### Dependencies
+
+* bump distroless/python3-debian13 from `72de1dd` to `ea9e345` ([#46](https://github.com/batou9150/mcp-posture/issues/46)) ([2c32f0b](https://github.com/batou9150/mcp-posture/commit/2c32f0b5c71d3aa832dd85dc582790f8a78b3d8b))
+* bump distroless/python3-debian13 from `e36c26a` to `72de1dd` ([#38](https://github.com/batou9150/mcp-posture/issues/38)) ([4205d96](https://github.com/batou9150/mcp-posture/commit/4205d965b0cf578588580c631f0375db039ab0a9))
+* bump python from `e48f59c` to `168d3a5` ([#42](https://github.com/batou9150/mcp-posture/issues/42)) ([66fb29a](https://github.com/batou9150/mcp-posture/commit/66fb29af7e4a341d93f2ee44312e3fef1475225d))
+* bump the dev group across 1 directory with 4 updates ([#43](https://github.com/batou9150/mcp-posture/issues/43)) ([1e0514b](https://github.com/batou9150/mcp-posture/commit/1e0514b83603e135222ab059f4b1dcb144886555))
+* bump the dev group with 4 updates ([#47](https://github.com/batou9150/mcp-posture/issues/47)) ([3358aab](https://github.com/batou9150/mcp-posture/commit/3358aab4ffb1f2556edeea3b376d890b06ec9805))
+* bump the runtime group with 2 updates ([#40](https://github.com/batou9150/mcp-posture/issues/40)) ([e875b20](https://github.com/batou9150/mcp-posture/commit/e875b20c6f5caf2a66931d97f882d8d43548ba66))
+
 ## [1.2.3](https://github.com/batou9150/mcp-posture/compare/v1.2.2...v1.2.3) (2026-11-28)
 
 
