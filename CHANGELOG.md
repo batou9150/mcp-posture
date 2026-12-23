@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.2.5](https://github.com/batou9150/mcp-posture/compare/v1.2.4...v1.2.5) (2026-12-23)
+
+
+### Dependencies
+
+* bump python from `168d3a5` to `608ead8` in the all group ([#54](https://github.com/batou9150/mcp-posture/issues/54)) ([b829bf0](https://github.com/batou9150/mcp-posture/commit/b829bf01e399f9b43a4697831f9a6f6669e3db37))
+* bump the all group with 4 updates ([#55](https://github.com/batou9150/mcp-posture/issues/55)) ([a55e78e](https://github.com/batou9150/mcp-posture/commit/a55e78e4bd5a06e9677260616d208d9c7db4a832))
+* bump the dev group with 7 updates ([#49](https://github.com/batou9150/mcp-posture/issues/49)) ([4000d19](https://github.com/batou9150/mcp-posture/commit/4000d194f7d38eb731a0e9d92412415445cd489b))
+* bump typer from 0.29.3 to 0.29.5 in the runtime group ([#50](https://github.com/batou9150/mcp-posture/issues/50)) ([465b58e](https://github.com/batou9150/mcp-posture/commit/465b58e4d0bc429fc5a472818afcb5e59053b12a))
+
 ## [1.2.4](https://github.com/batou9150/mcp-posture/compare/v1.2.3...v1.2.4) (2026-12-14)
 
 
