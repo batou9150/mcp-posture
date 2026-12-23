@@ -31,7 +31,7 @@ The CLI is run through `uvx`, no install needed, pinned to the release this skil
 for:
 
 ```bash
-MCPP="uvx mcp-posture@1.2.4" # x-release-please-version
+MCPP="uvx mcp-posture@1.2.5" # x-release-please-version
 ```
 
 ## Commands
