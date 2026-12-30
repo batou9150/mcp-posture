@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.6](https://github.com/batou9150/mcp-posture/compare/v1.2.5...v1.2.6) (2026-12-30)
+
+
+### Dependencies
+
+* bump the all group with 5 updates ([#56](https://github.com/batou9150/mcp-posture/issues/56)) ([dadbd2b](https://github.com/batou9150/mcp-posture/commit/dadbd2b710be868318cf58cc43d2ca904e557380))
+
 ## [1.2.5](https://github.com/batou9150/mcp-posture/compare/v1.2.4...v1.2.5) (2026-12-23)
 
 
